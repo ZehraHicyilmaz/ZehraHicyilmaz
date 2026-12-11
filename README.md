@@ -19,11 +19,11 @@
 | **Agentic AI Systems** | **Memory & Retrieval** |
 | :--- | :--- |
 | Multi-agent architectures, agent orchestration and intelligent automation | RAG, contextual memory, semantic search and vector databases |
-| **LLM Engineering**<br>Large language model integration, prompt engineering and context management | **Applied ML**<br>Deep learning, NLP and computer vision |
+| **LLM Engineering**<br>Large language model integration and context management | **Applied ML**<br>Deep learning, NLP and computer vision |
 
 ## 🚀 Selected Engineering Projects
 
-### 🤖 Multi-Agent Marketing Platform — *Non-public project*
+### 🤖 Multi-Agent Marketing Platform 
 
 Designed and developed an end-to-end multi-agent AI platform. My work spans agent orchestration, LLM integration, contextual memory, full-stack development and automated workflows.
 
