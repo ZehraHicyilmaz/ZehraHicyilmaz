@@ -59,8 +59,7 @@ Developed an interactive web-based learning platform within a TÜBİTAK-supporte
 
 `JavaScript` · `HTML` · `CSS` · `Firebase`
 
-## 🛠️ Technical Toolkit
-
+## 🛠️ Technical Skills
 **AI & LLM Engineering**
 
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-2563EB?style=flat-square) ![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent%20Systems-7C3AED?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-3A506B?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-087E83?style=flat-square) ![Semantic Memory](https://img.shields.io/badge/Semantic%20Memory-BE185D?style=flat-square) ![Vector Search](https://img.shields.io/badge/Vector%20Search-0369A1?style=flat-square) ![LLM Integration](https://img.shields.io/badge/LLM%20Integration-4338CA?style=flat-square)
